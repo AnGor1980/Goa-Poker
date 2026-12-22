@@ -1,6 +1,6 @@
 //
 //  AssistantView.swift
-//  AB100
+//  Goa-Poker
 //
 
 import SwiftUI

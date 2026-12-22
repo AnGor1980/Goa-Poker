@@ -1,6 +1,6 @@
 //
 //  Persistence.swift
-//  AB100
+//  Goa-Poker
 //
 //  Saved game, statistics, hand history, sound and haptics.
 //

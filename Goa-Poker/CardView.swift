@@ -1,6 +1,6 @@
 //
 //  CardView.swift
-//  AB100
+//  Goa-Poker
 //
 
 import SwiftUI

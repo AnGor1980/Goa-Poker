@@ -1,6 +1,6 @@
 //
-//  AB100App.swift
-//  AB100
+//  GoaPokerApp.swift
+//  Goa-Poker
 //
 //  Created by Andriy Gorshkov on 22.12.26.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct AB100App: App {
+struct GoaPokerApp: App {
     @State private var engine = GameEngine()
 
     var body: some Scene {

@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		7C23F1F030DB0F1600D335BA /* AB100.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AB100.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C23F1F030DB0F1600D335BA /* Goa-Poker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Goa-Poker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7C23F1F230DB0F1600D335BA /* AB100 */ = {
+		7C23F1F230DB0F1600D335BA /* Goa-Poker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AB100;
+			path = Goa-Poker;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		7C23F1E730DB0F1600D335BA = {
 			isa = PBXGroup;
 			children = (
-				7C23F1F230DB0F1600D335BA /* AB100 */,
+				7C23F1F230DB0F1600D335BA /* Goa-Poker */,
 				7C23F1F130DB0F1600D335BA /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		7C23F1F130DB0F1600D335BA /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				7C23F1F030DB0F1600D335BA /* AB100.app */,
+				7C23F1F030DB0F1600D335BA /* Goa-Poker.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		7C23F1EF30DB0F1600D335BA /* AB100 */ = {
+		7C23F1EF30DB0F1600D335BA /* Goa-Poker */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 7C23F1FB30DB0F1700D335BA /* Build configuration list for PBXNativeTarget "AB100" */;
+			buildConfigurationList = 7C23F1FB30DB0F1700D335BA /* Build configuration list for PBXNativeTarget "Goa-Poker" */;
 			buildPhases = (
 				7C23F1EC30DB0F1600D335BA /* Sources */,
 				7C23F1ED30DB0F1600D335BA /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				7C23F1F230DB0F1600D335BA /* AB100 */,
+				7C23F1F230DB0F1600D335BA /* Goa-Poker */,
 			);
-			name = AB100;
+			name = Goa-Poker;
 			packageProductDependencies = (
 			);
-			productName = AB100;
-			productReference = 7C23F1F030DB0F1600D335BA /* AB100.app */;
+			productName = Goa-Poker;
+			productReference = 7C23F1F030DB0F1600D335BA /* Goa-Poker.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 7C23F1EB30DB0F1600D335BA /* Build configuration list for PBXProject "AB100" */;
+			buildConfigurationList = 7C23F1EB30DB0F1600D335BA /* Build configuration list for PBXProject "Goa-Poker" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				7C23F1EF30DB0F1600D335BA /* AB100 */,
+				7C23F1EF30DB0F1600D335BA /* Goa-Poker */,
 			);
 		};
 /* End PBXProject section */
@@ -311,7 +311,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		7C23F1EB30DB0F1600D335BA /* Build configuration list for PBXProject "AB100" */ = {
+		7C23F1EB30DB0F1600D335BA /* Build configuration list for PBXProject "Goa-Poker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				7C23F1F930DB0F1700D335BA /* Debug */,
@@ -320,7 +320,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		7C23F1FB30DB0F1700D335BA /* Build configuration list for PBXNativeTarget "AB100" */ = {
+		7C23F1FB30DB0F1700D335BA /* Build configuration list for PBXNativeTarget "Goa-Poker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				7C23F1FC30DB0F1700D335BA /* Debug */,

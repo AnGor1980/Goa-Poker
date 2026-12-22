@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  AB100
+//  Goa-Poker
 //
 //  Created by Andriy Gorshkov on 22.12.26.
 //

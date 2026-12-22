@@ -1,6 +1,6 @@
 //
 //  GameEngine.swift
-//  AB100
+//  Goa-Poker
 //
 //  Tournament Texas Hold'em engine (No-Limit).
 //

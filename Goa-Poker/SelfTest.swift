@@ -1,6 +1,6 @@
 //
 //  SelfTest.swift
-//  AB100
+//  Goa-Poker
 //
 //  Launch with "-selftest" to run automated checks and exit.
 //

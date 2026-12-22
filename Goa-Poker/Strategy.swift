@@ -1,6 +1,6 @@
 //
 //  Strategy.swift
-//  AB100
+//  Goa-Poker
 //
 //  Rule-based decision making shared by AI players and the assistant.
 //

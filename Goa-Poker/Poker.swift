@@ -1,6 +1,6 @@
 //
 //  Poker.swift
-//  AB100
+//  Goa-Poker
 //
 //  Cards, hand evaluation and equity simulation.
 //
